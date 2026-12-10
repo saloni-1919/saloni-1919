@@ -450,27 +450,22 @@ I am particularly interested in exploring how intelligent systems can improve in
 
 ---
 
+
 ## 📊 GitHub Intelligence Dashboard
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saloni-1919&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D4EDD&icon_color=00D9FF&text_color=FFFFFF" alt="GitHub statistics" />
+<a href="https://github.com/saloni-1919?tab=repositories">
+<img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-9D4EDD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
+</a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saloni-1919&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D4EDD&text_color=FFFFFF" alt="Repository language statistics" />
+<a href="https://github.com/saloni-1919?tab=stars">
+<img src="https://img.shields.io/badge/STARRED_PROJECTS-EXPLORE-FF4FD8?style=for-the-badge&logo=github&logoColor=white" alt="Starred Projects" />
+</a>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=saloni-1919&theme=tokyonight&hide_border=true&background=0D1117&ring=9D4EDD&fire=FF4FD8&currStreakLabel=00D9FF" alt="GitHub contribution streak" />
-
-</div>
-
----
-
-## 🌠 Contribution Galaxy
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=saloni-1919&bg_color=0D1117&color=9D4EDD&line=00D9FF&point=FF4FD8&area=true&area_color=9D4EDD&hide_border=true" alt="GitHub contribution activity" />
+<img width="85%" src="https://streak-stats.demolab.com?user=saloni-1919&theme=tokyonight&hide_border=true&background=0D1117&ring=9D4EDD&fire=FF4FD8&currStreakLabel=00D9FF" alt="GitHub contribution streak" />
 
 </div>
 
