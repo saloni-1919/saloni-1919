@@ -192,7 +192,7 @@ Explore my portfolio and LinkedIn profile for credential details, academic achie
 
 <div align="center">
 
-<a href="https://saloni-1919.github.io/saloni-portfolio/"><img src="https://img.shields.io/badge/EXPLORE_CREDENTIALS-9D4EDD?style=for-the-badge&logo=academia&logoColor=white" alt="Explore credentials" /></a>
+<a href="https://www.credly.com/users/saloni-nathani"><img src="https://img.shields.io/badge/CREDLY-VERIFIED_CREDENTIALS-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly Credentials" /></a>
 
 <a href="https://www.linkedin.com/in/saloninathani/"><img src="https://img.shields.io/badge/PROFESSIONAL_PROFILE-00D9FF?style=for-the-badge&logo=linkedin&logoColor=black" alt="Professional profile" /></a>
 
@@ -511,6 +511,8 @@ I am particularly interested in exploring how intelligent systems can improve in
 <p>Open to professional opportunities, research collaborations and innovative projects across software engineering, artificial intelligence, data engineering and analytics.</p>
 
 <a href="https://www.linkedin.com/in/saloninathani/"><img src="https://img.shields.io/badge/LinkedIn-Connect-00D9FF?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
+
+<a href="https://www.credly.com/users/saloni-nathani"><img src="https://img.shields.io/badge/CREDLY-VERIFIED_CREDENTIALS-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly Credentials" /></a>
 
 <a href="https://saloni-1919.github.io/saloni-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-9D4EDD?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 
